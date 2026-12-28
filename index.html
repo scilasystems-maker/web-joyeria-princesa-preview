@@ -32,7 +32,7 @@
 :root{--vino:#3d0420;--vino2:#560629;--hondo:#26010f;--rosa:#f4cdc4;--perla:#fbe9e4;--tinta:#3a0a1c;--oro:#e8b765;
  --m:clamp(18px,4.2vw,68px);--dis:'Elsie','Bodoni 72',Didot,Georgia,serif;--txt:'Hanken Grotesk Variable','Hanken Grotesk',system-ui,sans-serif}
 *{box-sizing:border-box;min-width:0}
-html{background:var(--vino);scroll-padding-top:66px;-webkit-text-size-adjust:100%}
+html{scrollbar-color:#a8576f var(--vino);background:var(--vino);scroll-padding-top:66px;-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--vino);color:var(--perla);font:400 clamp(16px,1.08vw,23px)/1.6 var(--txt);overflow-x:clip}
 h1,h2,h3,p,ul,dl,dd,figure,fieldset{margin:0;padding:0;border:0}
 h1,h2,h3,legend{font-family:var(--dis);font-weight:400;line-height:1.06;text-wrap:balance}
@@ -185,7 +185,7 @@ button,input{font:inherit;color:inherit}
 .lupa{position:fixed;left:0;top:0;width:210px;height:210px;margin:-105px 0 0 -105px;border-radius:50%;z-index:15;pointer-events:none;opacity:0;background-repeat:no-repeat;box-shadow:0 0 0 7px #d9a04e,0 0 0 9px #7a4a12,0 18px 40px #0009,inset 0 0 26px #0008;transition:opacity .2s}
 .lupa.si{opacity:1}
 @media(hover:hover) and (pointer:fine){.pz{cursor:none}}
-@media(max-width:760px){.rej{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 calc(var(--m)*-1);padding:1px var(--m) 14px;scroll-padding:var(--m);gap:12px}.pz{flex:0 0 78vw;max-width:360px;aspect-ratio:4/5;scroll-snap-align:start}}
+@media(max-width:760px){.rej{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 calc(var(--m)*-1);padding:1px var(--m) 14px;scroll-padding:var(--m);gap:12px;scrollbar-width:none}.pz{flex:0 0 78vw;max-width:360px;aspect-ratio:4/5;scroll-snap-align:start}}
 </style>
 <section class="bandeja" id="bandeja">
  <div class="in">
